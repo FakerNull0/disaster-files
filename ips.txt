@@ -1,8 +1,8 @@
 \available ip publics (27 novemver 2026)~:
 
--/151.244.242.50 (brazil - south america)
--/stockholm.td2dr.com (mirror: 89.22.226.159) - europe
--46.29.115.169 (europe)
--servers.mxtappz.net (europe)
--us.mxtappz.net (united states - north america)
--fallback.mxtappz.net (extra)
+-/151.244.242.50Ё (brazil - south america)
+-/stockholm.td2dr.com~ (mirror: 89.22.226.159) - europe
+-46.29.115.169~ (europe)
+-servers.mxtappz.net~ (europe)
+-us.mxtappz.net~ (united states - north america)
+-fallback.mxtappz.net~ (extra)
