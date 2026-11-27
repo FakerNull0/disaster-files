@@ -1,4 +1,13 @@
-   {
-       "tag_name": "0.7.3",
-       "download_url": "https://github.com/FakerNull0/disaster-files/releases/download/v0.7.3/launcher.zip"
-   }
+{
+    "tag_name": "110",
+    "assets": [
+        {
+            "name": "DisasterWin.zip",
+            "browser_download_url": "https://github.com/FakerNull0/OM-Launcher/releases/download/110/DisasterWin.zip"
+        },
+        {
+            "name": "DisasterServer.zip",
+            "browser_download_url": "https://github.com/FakerNull0/OM-Launcher/releases/download/110/DisasterServer.zip"
+        }
+    ]
+}
